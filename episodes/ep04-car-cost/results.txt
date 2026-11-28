@@ -1,0 +1,39 @@
+HERO NUMBERS (20,000 runs, age 25 to 65, today's dollars)
+1. Used driver ends ahead of the new-every-5 driver by a median $507,702  (ahead by $400K+ in 62 of 100)
+2. Used driver ends ahead of the lease-forever driver by a median $645,173
+3. Average yearly car cost: new $10,278, lease $12,009, used $8,158  -> new costs $177 a month more
+4. Twist - buy new but keep it 15 years: used driver's lead shrinks to $98,369
+   Same new car, kept 15 years instead of 5: worth $398,425 by 65
+5. ONE new car at 25, then used for life: costs $147,206 by 65
+6. Used driver spends what she saves: lead is $-14,015; invests half: $247,018
+
+--- detail ---
+new      median wealth at 65 $632,954   mean yearly cost $10,278
+lease    median wealth at 65 $497,394   mean yearly cost $12,009
+used     median wealth at 65 $1,151,113   mean yearly cost $8,158
+keep     median wealth at 65 $1,033,939   mean yearly cost $8,231
+one      median wealth at 65 $982,326   mean yearly cost $8,420
+gap used-new p10/p50/p90: ['$182,918', '$507,702', '$1,435,479']
+gap used-lease p10/p50/p90: ['$286,598', '$645,173', '$1,519,351']
+used ahead of new in 100.0 of 100; of lease in 100.0
+new ahead of lease by median $117,592; new beats lease in 86 of 100
+lease gap $400K+: 77 of 100; $1M+: 26
+new loan #1 $48,500 -> $960/mo; later loans $25,477 -> $504/mo; trade-in $26,190; used price $29,100; used loan $26,137 -> $563/mo; lease with tax $660/mo
+depreciation per new car $23,810; x8 cars $190,480
+keep15 vs new p10/p50/p90: ['$152,625', '$398,425', '$1,055,130']; $400K+ in 50 of 100
+end car equity (median, today $): {'new': 25452, 'lease': 0, 'used': 10625, 'keep': 13432, 'one': 13590}
+used vs new, share of futures with lead $250K+: 81; $1M+: 20
+ONE new car at 25, then used forever: costs $147,206 by 65 (p10/p90 ['$11,618', '$574,649'])
+first 5 years, real cost: new $78,126, used $56,986, lease $61,036
+40-year real cost totals: new $411,115, lease $480,358, used $326,319
+stocks -2%/yr: used-new $287,180, used-lease $423,689
+stocks -4%/yr: used-new $165,560, used-lease $288,327
+old-car repairs x1.5: used-new $197,265, used ahead in 98 of 100, used-lease $329,734
+old-car repairs x2.0: used-new $-76,314, used ahead in 21 of 100, used-lease $38,557
+old-car repairs x3.0: used-new $-684,497, used ahead in 0 of 100, used-lease $-550,031
+used car dies young (age 10-12): used-new $186,585
+repairs x2 AND dies young: used-new $-304,478, ahead in 0 of 100
+seed 1: used-new $512,310, used-lease $649,521
+seed 2: used-new $503,303, used-lease $641,185
+seed 3: used-new $504,299, used-lease $637,894
+history: 47 yrs, mean stock 0.125, cpi 0.037
