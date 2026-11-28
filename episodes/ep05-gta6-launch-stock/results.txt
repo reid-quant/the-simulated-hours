@@ -1,0 +1,32 @@
+=== HERO NUMBERS (baseline, 10,000 runs) ===
+Take-Two: launch day -3.67% | launch week -7.8% | 1 year -10.8% vs market about +12% -> run-up -23 points (cold)
+Launches: 34 | real record: share beat the fund in 20 of 34
+1. Share beats the fund after 12 months:   60 in 100
+2. Sam's $10,000, typical run:             share $11,315 | fund $11,385
+3. Down a quarter or more after a year:    share 11 in 100 | fund 4 in 100
+   Loses money at all:                     share 28 in 100 | fund 17 in 100
+   Middle 80% of runs:                     share $7,106 to $15,590 | fund $9,297 to $12,722
+   $2,500 or more behind the fund: 12 in 100 | $2,500 or more ahead: 20 in 100
+4. First 3 months, share trails the market: 65 in 100 (real record 18 of 25; game publishers 10 of 11, typical -8 points)
+
+=== THE DIAL: how much hype was already in the price -> share beats the fund ===
+  real record: ran hot 5 of 11 (average edge +0 points) | cold 11 of 14 (average edge +11 points)
+  dial 0% hot: beats the fund 78 in 100 | typical share $11,276 vs fund $10,814 | down a quarter+ 1 in 100
+  dial 25% hot: beats the fund 71 in 100 | typical share $11,293 vs fund $11,135 | down a quarter+ 3 in 100
+  dial 50% hot: beats the fund 64 in 100 | typical share $11,343 vs fund $11,297 | down a quarter+ 6 in 100
+  dial 75% hot: beats the fund 57 in 100 | typical share $11,374 vs fund $11,402 | down a quarter+ 8 in 100
+  dial 100% hot: beats the fund 49 in 100 | typical share $11,387 vs fund $11,460 | down a quarter+ 10 in 100
+
+=== BREAK IT ON PURPOSE ===
+Only launches measured from the price file (25): real 16 of 25 -> beats the fund 66 in 100 | down a quarter+ 5 in 100
+Only game publishers: real 9 of 15 -> beats the fund 60 in 100 | down a quarter+ 20 in 100
+Only conglomerates: real 11 of 19 -> beats the fund 59 in 100 | down a quarter+ 5 in 100
+Delete Cyberpunk and GTA IV (the two disasters): real 20 of 32 -> beats the fund 63 in 100 | down a quarter+ 6 in 100
+Only launches since 2017 (all from memory): real 4 of 9 -> beats the fund 43 in 100 | down a quarter+ 29 in 100
+Take-Two's own four launches: real 2 of 4 -> beats the fund 52 in 100 | down a quarter+ 25 in 100
+Every assumption nudged by up to half, launches dropped at random: beats the fund ranges 52 to 67 in 100; down a quarter+ ranges 6 to 15 in 100
+
+=== CHECK AGAINST THE REAL RECORD ===
+GTA V (2013-09-17): history then said 8 of 15 beat the fund -> actual: share +35%, fund +20%
+Cyberpunk 2077 (2020-12-10): history then said 20 of 31 beat the fund -> actual: share -47%, fund +28%
+Run-up before launch vs edge after (25 measured launches): correlation -0.18 (weak)
