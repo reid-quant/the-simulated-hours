@@ -1,5 +1,5 @@
 """
-The Simulated Hours - Episode 04
+The Simulated Hours - Episode 05
 "GTA 6 Made $3.79 Billion in a Day. Should You Buy the Stock?"
 
 Historical stress test, run 22 Nov 2026.
