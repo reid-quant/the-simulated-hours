@@ -9,6 +9,7 @@ The code behind each simulation video on the channel. Every video gets its own f
 | 03 | [`episodes/ep03-nvidia-hardware-kings/`](episodes/ep03-nvidia-hardware-kings/) | *Nvidia Lost Half Its Value. I Replayed 100 Years of Crashes.* | How long Nvidia takes to get back to its October 2026 record, from 14 real cases since 1929 of a hardware leader falling 40% or more, replayed 20,000 times. Odds, not a forecast and not financial advice. |
 | 04 | [`episodes/ep04-ai-spending-trap/`](episodes/ep04-ai-spending-trap/) | *$730 Billion on AI. Who Pays If It Doesn't Pay Back?* | Whether AI revenue ever covers the yearly cost of the data centers four companies are buying, 2026 to 2030, played out 20,000 times. Odds, not a forecast and not financial advice. |
 | 05 | [`episodes/ep05-gta6-launch-stock/`](episodes/ep05-gta6-launch-stock/) | *GTA 6 Made $3.79 Billion in a Day. Should You Buy the Stock?* | Buying the company behind a record-breaking launch on launch day and holding a year, against an S&P 500 fund: 34 real launches since 2005, replayed 10,000 times. Odds, not a forecast and not financial advice. |
+| 06 | [`episodes/ep06-car-cost/`](episodes/ep06-car-cost/) | *How One $50,000 Car Costs You $400,000* | Three drivers from 25 to 65 (new car every five years, lease forever, used car until it dies) with the same car money, investing whatever the car doesn't eat, replayed 20,000 times from real US years 1976–2022. Odds, not a forecast and not financial advice. |
 
 ## Run it
 
