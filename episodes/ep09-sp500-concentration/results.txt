@@ -1,0 +1,51 @@
+HERO NUMBERS (20,000 runs, $100,000, ten years after a concentration peak, today's dollars)
+1. The index fund ends the decade worth LESS than it started in 65 of 100 futures (median $75,279).
+2. Same stocks in equal slices: median $90,353, ahead of the index fund in 86 of 100, by a median $14,215.
+3. Equal slices still lose money in 55 of 100, and the worst drop on the way is no smaller: median -62% for the index fund, -64% for equal slices.
+4. Twist - Sam keeps paying in $500 a month (pays in $160,000 in all): index fund median $130,489, below what she paid in in 63 of 100; equal slices $151,289.
+5. Stress - any decade from 1926 on, not just after peaks: index fund loses in 14 of 100, median $197,945; equal slices ahead in 54 of 100 by $2,359.
+   Stress - the next decade looks like the last one: index fund median $264,845, equal slices BEHIND by $38,164, ahead in only 5 of 100.
+
+--- what actually happened to $100,000 after each peak (today's dollars, after fund fees) ---
+1929: after 10y cap $71,238 equal $76,074 | after 20y cap $98,137 equal $123,620 | worst drop cap -79% equal -82% | last month under water: cap 20.1y equal 14.8y
+1973: after 10y cap $78,771 equal $96,544 | after 20y cap $240,608 equal $293,772 | worst drop cap -54% equal -56% | last month under water: cap 12.1y equal 11.7y
+2000: after 10y cap $72,563 equal $97,534 | after 20y cap $171,621 equal $212,181 | worst drop cap -54% equal -57% | last month under water: cap 13.3y equal 11.6y
+
+--- base case detail ---
+cap       75,278.6
+equal     90,352.9
+gap       14,215.1
+eq_ahead  86.1
+cap_lost  64.6
+eq_lost   54.7
+cap_p10   26,789.8
+cap_p90   205,842.5
+eq_p10    28,051.7
+eq_p90    286,832.4
+gap_p10   -1,075.1
+gap_p90   84,842.0
+cap_drop  -0.618
+eq_drop   -0.635
+cap_half  73.5
+eq_half   77.5
+median real return a year: cap -2.80%, equal -1.01%
+equal ahead by $25K+: 35 of 100; cap ahead by $10K+: 1 of 100
+cap fund doubles: 11 of 100; equal doubles: 19
+cap below $75K: 50; equal below $75K: 42
+pool = only the decade after 1929: cap $71,815 lost in 61; equal $76,099 lost in 58; equal ahead 59 by $2,935
+pool = only the decade after 1973: cap $81,200 lost in 66; equal $99,334 lost in 51; equal ahead 95 by $17,119
+pool = only the decade after 2000: cap $74,036 lost in 68; equal $99,819 lost in 50; equal ahead 94 by $25,126
+20-year horizon after peaks: cap $162,318 lost in 31; equal $199,284; equal ahead 85 by $33,752
+all-history pool: cap p10/p50/p90 $87,440/$197,945/$408,439; equal $200,663; eq lost 15; drops cap -37% equal -40%
+last-10-years pool: cap lost 1, equal $220,854, equal lost 4
+gap stretched x1.44 (today's top-10 share vs 2000's): cap $68,049 lost in 70; equal ahead 88 by $20,927; cap drop -62%
+keeps paying in: cap p10/p50/p90 ['$61,459', '$130,489', '$296,827']; equal median $151,289; equal ahead 87 by $19,943; equal below paid-in 53
+keeps paying in, 20 years (paid in $220,000): cap $327,572 below paid-in 29; equal $388,279
+block 6 months: cap $75,196 lost 65; equal ahead 84 by $14,087
+block 24 months: cap $75,493 lost 65; equal ahead 85 by $14,787
+block 60 months: cap $74,646 lost 69; equal ahead 90 by $16,061
+seed 1: cap $74,764 lost 64; equal $90,484 ahead 86 by $14,226; eq lost 55
+seed 2: cap $74,138 lost 65; equal $89,401 ahead 86 by $14,127; eq lost 55
+seed 3: cap $74,164 lost 65; equal $89,309 ahead 86 by $13,823; eq lost 55
+1926-2023: real return a year cap 6.78% equal 7.14%  (192607..202308)
+last 10y: real return a year cap 10.06% equal 8.35%  (201309..202308)
