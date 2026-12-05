@@ -1,0 +1,46 @@
+HERO NUMBERS (20,000 runs, a $400,000 30-year mortgage, a spare $500 a month, today's dollars)
+1. Mortgage at 3%: investing the $500 beats paying down in 94 of 100 futures; middle run $209,038 ahead (rough run $26,228, great run $703,999)
+2. Mortgage at 5%: investing the $500 beats paying down in 87 of 100 futures; middle run $158,403 ahead (rough run -$17,429, great run $631,578)
+3. Mortgage at 7%: investing the $500 beats paying down in 72 of 100 futures; middle run $91,805 ahead (rough run -$86,317, great run $529,645)
+4. Breakeven: the coin flips at a mortgage rate of 9.14%. Above it, paying the house off wins more often than not.
+5. At today's 30-year rate of 7.28%: investing wins 70 of 100; middle run $81,013
+6. The payer at 7%: mortgage gone after 19.2 years (10.8 years early), $229,826 less interest paid
+
+--- detail ---
+history: 1164 months 1926-2022; mean yearly stock return 10.099% (compound), inflation 2.937%
+rate 3.00%: pmt $1,686/mo; payer done in 245 months (20.4 yrs, 9.6 early); interest saved $71,796; total interest on schedule $207,110; investor wins 94.5; gap p10/p50/p90 $26,228 / $209,038 / $703,999; median fund investor $384,490, payer $165,406
+rate 4.00%: pmt $1,910/mo; payer done in 243 months (20.2 yrs, 9.8 early); interest saved $103,901; total interest on schedule $287,478; investor wins 91.2; gap p10/p50/p90 $6,927 / $185,621 / $671,258; median fund investor $384,490, payer $188,515
+rate 5.00%: pmt $2,147/mo; payer done in 239 months (19.9 yrs, 10.1 early); interest saved $140,740; total interest on schedule $373,023; investor wins 86.7; gap p10/p50/p90 -$17,429 / $158,403 / $631,578; median fund investor $384,490, payer $216,136
+rate 6.00%: pmt $2,398/mo; payer done in 235 months (19.6 yrs, 10.4 early); interest saved $182,636; total interest on schedule $463,353; investor wins 80.2; gap p10/p50/p90 -$47,297 / $126,961 / $583,662; median fund investor $384,490, payer $248,803
+rate 7.00%: pmt $2,661/mo; payer done in 231 months (19.2 yrs, 10.8 early); interest saved $229,826; total interest on schedule $558,036; investor wins 72.4; gap p10/p50/p90 -$86,317 / $91,805 / $529,645; median fund investor $384,490, payer $286,523
+rate 7.28%: pmt $2,737/mo; payer done in 230 months (19.2 yrs, 10.8 early); interest saved $244,013; total interest on schedule $585,266; investor wins 69.9; gap p10/p50/p90 -$98,714 / $81,013 / $511,767; median fund investor $384,490, payer $298,268
+rate 8.00%: pmt $2,935/mo; payer done in 226 months (18.8 yrs, 11.2 early); interest saved $282,455; total interest on schedule $656,621; investor wins 62.8; gap p10/p50/p90 -$134,161 / $51,411 / $464,077; median fund investor $384,490, payer $330,772
+rate 9.00%: pmt $3,218/mo; payer done in 221 months (18.4 yrs, 11.6 early); interest saved $340,550; total interest on schedule $758,657; investor wins 51.6; gap p10/p50/p90 -$192,803 / $6,372 / $391,340; median fund investor $384,490, payer $381,000
+rate 10.00%: pmt $3,510/mo; payer done in 215 months (17.9 yrs, 12.1 early); interest saved $404,013; total interest on schedule $863,703; investor wins 39.8; gap p10/p50/p90 -$263,869 / -$41,944 / $311,388; median fund investor $384,490, payer $438,322
+rate where investing wins 90 of 100: 4.30%; 75 of 100: 6.69%; 25 of 100: 11.37%; 10 of 100: 13.33%
+seed 1: breakeven 9.12%; 3% win 94.3, med $206,890; 7% win 72.2, med $88,612
+seed 2: breakeven 9.12%; 3% win 94.3, med $208,683; 7% win 71.8, med $90,598
+seed 3: breakeven 9.14%; 3% win 94.7, med $211,279; 7% win 72.4, med $91,763
+year 10 at 3%: investor's fund after tax p10/p50/p90 (year-10 $) ['$64,170', '$99,312', '$139,418']; in today's $ median $72,611; put in $60,000; investor owes $304,079, payer owes $234,209 (payer owes $69,871 less); payer's required payment is still $1,686, payer's fund $0; fund worth less than the extra debt in 15 of 100; fund worth less than she put in, in 8 of 100
+year 10 at 7%: investor's fund after tax p10/p50/p90 (year-10 $) ['$64,170', '$99,312', '$139,418']; in today's $ median $72,611; put in $60,000; investor owes $343,250, payer owes $256,707 (payer owes $86,542 less); payer's required payment is still $2,661, payer's fund $0; fund worth less than the extra debt in 32 of 100; fund worth less than she put in, in 8 of 100
+base: 3%: wins 94, med $209,038 | 5%: wins 87, med $158,403 | 7%: wins 72, med $91,805 | breakeven 9.14%
+stocks 1 pt/yr weaker: 3%: wins 91, med $149,985 | 5%: wins 81, med $103,082 | 7%: wins 63, med $42,470 | breakeven 8.17%
+stocks 2 pts/yr weaker: 3%: wins 87, med $104,405 | 5%: wins 73, med $61,596 | 7%: wins 52, med $5,795 | breakeven 7.19%
+stocks 3 pts/yr weaker: 3%: wins 82, med $69,382 | 5%: wins 64, med $30,099 | 7%: wins 41, med -$20,469 | breakeven 6.24%
+tax-free account (401k/Roth): 3%: wins 96, med $279,276 | 5%: wins 90, med $222,651 | 7%: wins 78, med $147,875 | breakeven 9.94%
+interest deductible at 22%: 3%: wins 96, med $233,177 | 5%: wins 91, med $202,441 | 7%: wins 84, med $160,204 | breakeven 11.72%
+investor invests half the $500: 3%: wins 62, med $25,605 | 5%: wins 42, med -$18,486 | 7%: wins 22, med -$77,851 | breakeven 4.22%
+investor invests 80% of the $500: 3%: wins 88, med $134,083 | 5%: wins 75, med $85,673 | 7%: wins 56, med $20,971 | breakeven 7.58%
+payer invests half the freed payment: 3%: wins 100, med $296,039 | 5%: wins 99, med $269,370 | 7%: wins 98, med $232,283 | breakeven 14.00%
+payer spends the freed payment: 3%: wins 100, med $384,490 | 5%: wins 100, med $384,490 | 7%: wins 100, med $384,490 | breakeven 14.00%
+investor panics: sells at -30%, out 24 months: 3%: wins 96, med $232,109 | 5%: wins 90, med $179,311 | 7%: wins 75, med $108,479 | breakeven 9.38%
+investor panics: sells at -20%, out 36 months: 3%: wins 87, med $119,716 | 5%: wins 73, med $71,134 | 7%: wins 52, med $7,216 | breakeven 7.21%
+extra $250: 3%: wins 95, med $115,995 | 5%: wins 87, med $89,760 | 7%: wins 73, med $52,854 | breakeven 9.14%
+extra $1,000: 3%: wins 94, med $352,138 | 5%: wins 86, med $258,972 | 7%: wins 71, med $144,635 | breakeven 9.13%
+history 1976-2022 only: 3%: wins 99, med $246,256 | 5%: wins 95, med $200,420 | 7%: wins 85, med $137,505 | breakeven 10.15%
+history 1966-1981 only (stagflation): 3% wins 89; 7% wins 13
+3%: investor behind by $50K+ in 2 of 100; ahead by $100K+ in 73; ahead by $250K+ in 43
+5%: investor behind by $50K+ in 6 of 100; ahead by $100K+ in 63; ahead by $250K+ in 36
+7%: investor behind by $50K+ in 16 of 100; ahead by $100K+ in 48; ahead by $250K+ in 26
+(loan and horizon cut to 20 years, same $400K) 3%: wins 91, med $78,905
+(loan and horizon cut to 20 years, same $400K) 7%: wins 70, med $33,303
