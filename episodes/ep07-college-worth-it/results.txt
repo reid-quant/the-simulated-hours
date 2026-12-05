@@ -1,0 +1,172 @@
+HERO NUMBERS (20,000 lifetimes, age 18 to 65, take-home pay in today's dollars)
+1. The degree life finishes ahead in 47 of 100.  Median gap $-71,567 (10th-90th percentile $-575,160 to $2,065,309)
+2. Finish AND land a degree-level job (47 of 100 who enrol): ahead in 81 of 100, median $990,254
+   Finish but stay underemployed (21 of 100): ahead in 44 of 100, median $-113,919
+   Start but don't finish (33 of 100): ahead in 0 of 100, median $-153,633
+3. Loan: $147,407 owed at graduation, $1,820 a month for ten years. The four-year head start is worth $112,312 of take-home pay.
+4. Graduates who land the job and win pull ahead for good at a median age of 35
+5. AI moderate: degree ahead in 45 of 100, median gap $-77,239
+5. AI severe: degree ahead in 42 of 100, median gap $-83,819
+5. AI extreme: degree ahead in 38 of 100, median gap $-95,837
+6. Price and interest: free degree -> ahead in 51 of 100; loan at 6.52% -> 47.5; loan at 14% -> 45.3
+7. The shakiest assumption - a half-finished degree adds nothing to pay. Give it +10% (the raw BLS gap): degree ahead in 67 of 100
+8. Head-to-heads, graduate who lands the job vs the no-degree career, no luck: degree wins 522 of 625
+
+--- detail ---
+mean degree-career median $91,116; no-degree $60,830; underemployed base $62,790; avg landing miss 0.408
+balance at graduation with tuition inflation $152,648, first payment $1,884/mo; flat-price balance $147,407, $1,820/mo, total repaid $218,372
+gap percentiles 10/25/50/75/90: ['$-575,160', '$-219,285', '$-71,567', '$1,010,921', '$2,065,309']
+gap >= $500K in 36 of 100; >= $1M in 25; <= -$250K in 22
+median lifetime take-home: degree life $2,373,939, no-degree life $2,061,067
+  by birthday 22: degree life ahead in 0 of 100, median gap $-98,683; landed-only median $-111,723
+  by birthday 26: degree life ahead in 4 of 100, median gap $-135,001; landed-only median $-134,041
+  by birthday 30: degree life ahead in 12 of 100, median gap $-162,012; landed-only median $-132,756
+  by birthday 35: degree life ahead in 23 of 100, median gap $-143,529; landed-only median $-44,741
+  by birthday 40: degree life ahead in 31 of 100, median gap $-105,676; landed-only median $95,301
+  by birthday 50: degree life ahead in 41 of 100, median gap $-83,736; landed-only median $433,969
+break-even age (landed winners) 25/50/75th pct: [29. 35. 41.]
+break-even age (all winners) median 36
+shares: finish 67.5, landed 47.0, stuck 20.5, late 7.3
+late movers ahead in 75 of 100; on-time landers 82
+vs the 15 trades only: degree ahead in 44 of 100 (median $-81,169); vs the 10 other no-degree careers: 51 (median $40,534)
+by degree career (all who enrol / those who land it):
+  Software developers               56    97   median $554,680
+  Data scientists                   53    93   median $330,986
+  Computer systems analysts         54    91   median $315,227
+  Electrical engineers              56    95   median $435,268
+  Mechanical engineers              54    91   median $308,645
+  Industrial engineers              58    91   median $487,938
+  Civil engineers                   57    90   median $363,605
+  Construction managers             57    96   median $512,208
+  Registered nurses                 52    86   median $90,921
+  Accountants and auditors          48    80   median $-67,347
+  High school teachers              40    64   median $-93,209
+  Elementary school teachers        36    55   median $-102,842
+  Financial analysts                49    89   median $-26,789
+  Personal financial advisors       51    91   median $104,542
+  Management analysts               51    91   median $58,405
+  Insurance underwriters            44    75   median $-77,042
+  Market research analysts          46    76   median $-73,266
+  Loan officers                     45    74   median $-76,918
+  Human resources specialists       45    75   median $-83,482
+  Technical writers                 43    84   median $-76,841
+  Editors                           41    74   median $-82,790
+  Public relations specialists      41    70   median $-83,785
+  Graphic designers                 33    53   median $-124,188
+  News reporters                    33    56   median $-134,800
+  Social workers                    33    48   median $-107,691
+by no-degree career (share of runs where the DEGREE life wins against it):
+  Elevator installers               31   landed-only    56
+  Power-line installers             34   landed-only    62
+  Aircraft mechanics                37   landed-only    69
+  Industrial machinery mechanics    46   landed-only    78
+  Wind turbine technicians          44   landed-only    75
+  Plumbers                          44   landed-only    79
+  Electricians                      45   landed-only    75
+  Diesel mechanics                  45   landed-only    80
+  HVAC mechanics                    47   landed-only    83
+  Carpenters                        51   landed-only    83
+  Equipment operators               50   landed-only    81
+  Truck drivers                     45   landed-only    81
+  Welders                           44   landed-only    80
+  Solar installers                  50   landed-only    86
+  Auto mechanics                    50   landed-only    88
+  Police officers                   34   landed-only    63
+  Licensed practical nurses         40   landed-only    72
+  Firefighters                      43   landed-only    80
+  Real estate agents                47   landed-only    84
+  Bookkeeping clerks                53   landed-only    86
+  Administrative assistants         55   landed-only    93
+  Construction laborers             56   landed-only    92
+  Customer service reps             57   landed-only    91
+  Cooks                             59   landed-only    98
+  Retail sales workers              64   landed-only    97
+head-to-head grid (no luck): degree careers beaten by each no-degree career
+  Elevator installers            beats 22 of 25 degrees   lifetime $3,983,569
+  Power-line installers          beats 17 of 25 degrees   lifetime $3,507,228
+  Aircraft mechanics             beats 12 of 25 degrees   lifetime $3,010,818
+  Industrial machinery mechanics beats  4 of 25 degrees   lifetime $2,475,234
+  Wind turbine technicians       beats  4 of 25 degrees   lifetime $2,475,917
+  Plumbers                       beats  4 of 25 degrees   lifetime $2,465,001
+  Electricians                   beats  4 of 25 degrees   lifetime $2,444,134
+  Diesel mechanics               beats  4 of 25 degrees   lifetime $2,394,580
+  HVAC mechanics                 beats  4 of 25 degrees   lifetime $2,366,373
+  Carpenters                     beats  4 of 25 degrees   lifetime $2,350,413
+  Equipment operators            beats  4 of 25 degrees   lifetime $2,314,038
+  Truck drivers                  beats  4 of 25 degrees   lifetime $2,278,406
+  Welders                        beats  0 of 25 degrees   lifetime $2,096,906
+  Solar installers               beats  0 of 25 degrees   lifetime $2,074,265
+  Auto mechanics                 beats  0 of 25 degrees   lifetime $1,980,705
+  Police officers                beats 10 of 25 degrees   lifetime $2,790,412
+  Licensed practical nurses      beats  4 of 25 degrees   lifetime $2,376,120
+  Firefighters                   beats  2 of 25 degrees   lifetime $2,195,481
+  Real estate agents             beats  0 of 25 degrees   lifetime $2,129,104
+  Bookkeeping clerks             beats  0 of 25 degrees   lifetime $1,891,477
+  Administrative assistants      beats  0 of 25 degrees   lifetime $1,808,117
+  Construction laborers          beats  0 of 25 degrees   lifetime $1,750,527
+  Customer service reps          beats  0 of 25 degrees   lifetime $1,683,021
+  Cooks                          beats  0 of 25 degrees   lifetime $1,395,350
+  Retail sales workers           beats  0 of 25 degrees   lifetime $1,357,083
+  Software developers            beats 25 of 25 no-degree careers   lifetime $4,502,589
+  Data scientists                beats 25 of 25 no-degree careers   lifetime $4,067,282
+  Computer systems analysts      beats 24 of 25 no-degree careers   lifetime $3,611,868
+  Electrical engineers           beats 25 of 25 no-degree careers   lifetime $4,219,037
+  Mechanical engineers           beats 24 of 25 no-degree careers   lifetime $3,556,476
+  Industrial engineers           beats 23 of 25 no-degree careers   lifetime $3,503,249
+  Civil engineers                beats 23 of 25 no-degree careers   lifetime $3,452,124
+  Construction managers          beats 24 of 25 no-degree careers   lifetime $3,901,684
+  Registered nurses              beats 23 of 25 no-degree careers   lifetime $3,345,765
+  Accountants and auditors       beats 22 of 25 no-degree careers   lifetime $2,894,183
+  High school teachers           beats 21 of 25 no-degree careers   lifetime $2,512,464
+  Elementary school teachers     beats 11 of 25 no-degree careers   lifetime $2,239,702
+  Financial analysts             beats 24 of 25 no-degree careers   lifetime $3,539,275
+  Personal financial advisors    beats 24 of 25 no-degree careers   lifetime $3,587,040
+  Management analysts            beats 23 of 25 no-degree careers   lifetime $3,484,723
+  Insurance underwriters         beats 22 of 25 no-degree careers   lifetime $2,818,657
+  Market research analysts       beats 21 of 25 no-degree careers   lifetime $2,733,257
+  Loan officers                  beats 21 of 25 no-degree careers   lifetime $2,665,405
+  Human resources specialists    beats 21 of 25 no-degree careers   lifetime $2,640,777
+  Technical writers              beats 23 of 25 no-degree careers   lifetime $3,113,071
+  Editors                        beats 21 of 25 no-degree careers   lifetime $2,705,723
+  Public relations specialists   beats 21 of 25 no-degree careers   lifetime $2,601,667
+  Graphic designers              beats 11 of 25 no-degree careers   lifetime $2,210,827
+  News reporters                 beats 10 of 25 no-degree careers   lifetime $2,185,247
+  Social workers                 beats 10 of 25 no-degree careers   lifetime $2,171,066
+landed-only median gap is deepest at birthday 28: $-137,316; crosses zero at birthday 37
+everyone who finishes (67 of 100): ahead in 69, median $586,137
+mean gap $419,175; no-degree life: share who quit the apprenticeship 27 of 100
+  vs the average high-school job   degree ahead in  52.5 of 100, median gap $113,098, landed-only 88
+  average net price $86,640        degree ahead in  48.1 of 100, median gap $-56,130, landed-only 82
+  dropouts earn 10% more (BLS some-college gap) degree ahead in  67.2 of 100, median gap $111,022, landed-only 81
+  tuition only $49,160             degree ahead in  49.3 of 100, median gap $-34,407, landed-only 83
+  free degree                      degree ahead in  50.8 of 100, median gap $36,738, landed-only 85
+  degree costs $240K               degree ahead in  43.1 of 100, median gap $-121,686, landed-only 76
+  loan at 6.52%                    degree ahead in  47.5 of 100, median gap $-66,070, landed-only 81
+  loan at 11.4%                    degree ahead in  46.1 of 100, median gap $-80,434, landed-only 80
+  loan at 14%                      degree ahead in  45.3 of 100, median gap $-89,213, landed-only 79
+  20-year loan                     degree ahead in  46.0 of 100, median gap $-83,737, landed-only 80
+  30% need a fifth year            degree ahead in  46.1 of 100, median gap $-73,843, landed-only 80
+  finish odds 80%                  degree ahead in  56.0 of 100, median gap $230,447, landed-only 81
+  finish odds 55%                  degree ahead in  38.7 of 100, median gap $-87,665, landed-only 81
+  everyone finishes                degree ahead in  69.3 of 100, median gap $583,961, landed-only 80
+  everyone lands a degree job      degree ahead in  54.0 of 100, median gap $231,238, landed-only 80
+  everyone finishes and lands      degree ahead in  79.9 of 100, median gap $958,787, landed-only 80
+  every apprentice finishes        degree ahead in  42.9 of 100, median gap $-85,238, landed-only 75
+  apprentice quit rate 60%         degree ahead in  48.3 of 100, median gap $-63,235, landed-only 82
+  trades stop at 60                degree ahead in  49.1 of 100, median gap $-35,531, landed-only 84
+  trades stop at 55                degree ahead in  51.3 of 100, median gap $67,409, landed-only 86
+  trade pay +15%                   degree ahead in  44.8 of 100, median gap $-79,253, landed-only 78
+  trade pay +30%                   degree ahead in  42.7 of 100, median gap $-85,443, landed-only 74
+  trade pay -15%                   degree ahead in  49.6 of 100, median gap $-15,082, landed-only 84
+  money grows 3% a year            degree ahead in  41.0 of 100, median gap $-73,600, landed-only 73
+  money grows 5% a year            degree ahead in  36.0 of 100, median gap $-76,429, landed-only 66
+  money grows 7% a year            degree ahead in  30.8 of 100, median gap $-81,080, landed-only 58
+  AI severe + trade pay +15%       degree ahead in  39.2 of 100, median gap $-93,726, landed-only 66
+  AI severe, loan at 11.4%         degree ahead in  40.7 of 100, median gap $-93,225, landed-only 68
+  AI moderate  landed share 45; landed-only win 76; high-exposure degrees 41; low-exposure degrees 44
+  AI severe    landed share 43; landed-only win 69; high-exposure degrees 35; low-exposure degrees 45
+  AI extreme   landed share 41; landed-only win 60; high-exposure degrees 29; low-exposure degrees 46
+  base: high-exposure degrees 45; low-exposure 43
+  seed 1: ahead in 46.5, median $-72,628
+  seed 2: ahead in 46.3, median $-72,786
+  seed 3: ahead in 46.6, median $-72,158
