@@ -1,0 +1,49 @@
+HERO NUMBERS (50,000 runs, $1M at 65, 60/40, 30 years, today's dollars)
+history 1926-2022: stocks 6.9% a year after inflation, bonds 1.6%
+today's CAPE 40.3 has gone with -0.1% a year from stocks over the next 10 years (R2 0.33, 88 starting years); bonds start at a 2.6% real yield
+3% rule ($2,500 a month): runs out before 95 in 0 of 100 on history | 6 from today's prices | 8 with health costs | 25 if the first five years are a crash
+4% rule ($3,333 a month): runs out before 95 in 6 of 100 on history | 28 from today's prices | 33 with health costs | 71 if the first five years are a crash
+5% rule ($4,167 a month): runs out before 95 in 22 of 100 on history | 57 from today's prices | 63 with health costs | 95 if the first five years are a crash
+4% rule, crash in years 1-5, when it runs out: median age 87, one in ten by age 82
+5% rule, crash in years 1-5: runs out in 95 of 100, median age 83, one in ten by age 79, by 78 in 3 of 100
+TWIST same 30 years, same average return: crash first -> out of money in 71 of 100; played backwards (crash last) -> 12 of 100
+FIX 10% pay cut whenever the pot is below $800,000: 4% runs out in 23 of 100 (crash runs: 55); median lifetime spending $1,182,363 vs $1,263,408
+FIX 20% pay cut whenever the pot is below $800,000: 4% runs out in 14 of 100 (crash runs: 38); median lifetime spending $1,125,096 vs $1,263,408
+crash runs: stocks fall a median 40% over the first five years; the 4% pot is down to $640,920 at 70, so $40,000 is 6.2% of it
+highest rate that lasts in 90 of 100: 4.3% on history, 3.1% from today
+
+--- detail ---
+history years 1926-2022 (97), arithmetic means: stocks 0.086, bonds 0.020
+rate 3.0%: hist 0.5 | start 6.1 | health 8.2 | crash 25.3 | no-crash 3.8
+rate 3.5%: hist 2.2 | start 15.1 | health 18.7 | crash 48.3 | no-crash 11.1
+rate 4.0%: hist 6.0 | start 27.9 | health 33.1 | crash 71.1 | no-crash 23.4
+rate 4.5%: hist 12.7 | start 42.8 | health 48.5 | crash 86.9 | no-crash 38.6
+rate 5.0%: hist 21.7 | start 57.5 | health 62.9 | crash 95.5 | no-crash 54.6
+crash fifth: first-5-year real stock return median -39.5%, cut-off -30.2%; all runs median 7.8%
+rate 3% health lens: median pot at 95 $1,041,027, p10 $49,495, p90 $3,275,193; of failures, median age 91, p10 age 87; fail by 78: 0.0, by 85: 0.4, by 90: 3.3
+rate 4% health lens: median pot at 95 $364,293, p10 $0, p90 $2,241,037; of failures, median age 89, p10 age 84; fail by 78: 0.0, by 85: 7.2, by 90: 20.1
+rate 5% health lens: median pot at 95 $0, p10 $0, p90 $1,256,213; of failures, median age 86, p10 age 81; fail by 78: 0.7, by 85: 27.4, by 90: 48.8
+4%: stocks tilted only 31.5
+4%: bonds tilted only 4.9
+4%: history + health only 8.1
+stress - stocks 2 pts better than CAPE says: 3% 4 | 4% 23 | 5% 51
+stress - stocks 2 pts worse: 3% 14 | 4% 45 | 5% 74
+stress - stocks at their long-run average (CAPE ignored): 3% 1 | 4% 7 | 5% 23
+stress - inflation 2 pts hotter than bonds priced in, for 10 years: 3% 12 | 4% 41 | 5% 70
+stress - bonds at their long-run average: 3% 10 | 4% 37 | 5% 67
+health costs +0% over inflation: 4% fails 28
+health costs +1% over inflation: 4% fails 30
+health costs +3% over inflation: 4% fails 36
+stock share 50%: 4% fails 31, 3% 6
+stock share 75%: 4% fails 37, 3% 13
+seed 1: 4% hist 6.2, health 33.6
+seed 2: 4% hist 6.1, health 32.8
+seed 3: 4% hist 6.2, health 33.3
+real retiree, start of 1929, 4%: lasted 30 of 30 years on record, pot now $748,954
+real retiree, start of 1966, 4%: lasted 25 of 30 years on record, pot now $5,148
+real retiree, start of 1968, 4%: lasted 27 of 30 years on record, pot now $12,485
+real retiree, start of 1969, 4%: lasted 25 of 30 years on record, pot now $26,550
+real retiree, start of 1973, 4%: lasted 30 of 30 years on record, pot now $161,101
+real retiree, start of 2000, 4%: lasted 23 of 23 years on record, pot now $547,500
+highest rate that lasts in 90 of 100, history: 4.32%
+highest rate that lasts in 90 of 100, 2026 start + health: 3.09%
