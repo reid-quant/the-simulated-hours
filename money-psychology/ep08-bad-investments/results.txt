@@ -1,0 +1,27 @@
+=== Main run: steady 8% index (script's setup): the result depends on what the holder does ===
+cutter median after 10y: $72,022
+holder holds all ten years, never sells: median $20,074, below $50k 72%, cutter ahead 75%, holder ahead 11.4%, same result (cutter's rule never fired) 13.4%, median gap $46,669, gap of medians $51,947
+holder sells the first time it is back to $50,000: median $110,901, below $50k 12%, cutter ahead 22%, holder ahead 78.5%, same result (cutter's rule never fired) 0.0%, median gap $-38,245, gap of medians $-38,879
+holder waits for even only after a 25% drop: median $57,309, below $50k 48%, cutter ahead 52%, holder ahead 34.3%, same result (cutter's rule never fired) 13.4%, median gap $5,535, gap of medians $14,712
+
+=== Check: index with normal market swings (16%/yr): the result depends on what the holder does ===
+cutter median after 10y: $65,404
+holder holds all ten years, never sells: median $20,074, below $50k 72%, cutter ahead 73%, holder ahead 13.9%, same result (cutter's rule never fired) 13.4%, median gap $32,728, gap of medians $45,329
+holder sells the first time it is back to $50,000: median $90,257, below $50k 20%, cutter ahead 24%, holder ahead 76.3%, same result (cutter's rule never fired) 0.0%, median gap $-26,585, gap of medians $-24,853
+holder waits for even only after a 25% drop: median $44,090, below $50k 53%, cutter ahead 53%, holder ahead 33.9%, same result (cutter's rule never fired) 13.4%, median gap $6,030, gap of medians $21,314
+
+Detail for the literal reading (holder sells the first time it is back to even):
+--- steady 8% index ---
+paths: 20,000  turnarounds: 29.8%
+holder median after 10y: $110,901
+holder below $50,000 after 10y: 12.1%
+holder never got back to even in 10y: 12.1%
+cutter median after 10y: $72,022
+cutter below $50,000 after 10y: 6.9%
+median gap (cutter - holder): $-38,245
+gap of medians: $-38,879
+cutter ahead: 21.5%   holder ahead: 78.5%
+cutter sold: 86.7%  by stop-loss: 77.9%  median sale value: $36,028  median sale month: 13
+among turnarounds, holder ahead: 70.8%; among bleeders, holder ahead: 81.8%
+$37,500 at 8% for 8 years: $69,410
+

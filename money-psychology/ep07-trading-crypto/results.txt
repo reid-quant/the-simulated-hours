@@ -1,0 +1,23 @@
+money put in: 73,000
+median final  index: 124,000  active: 29,000  90/10: 118,000
+active traders who ended below money put in: 76.5 %
+active traders who beat their own index lane: 13.2 %
+active traders who at least doubled their index lane: 6.3 %
+index investors who ended below money put in: 7.8 %
+90/10 vs index median ratio: 0.955
+90/10 median / active median: 4.0x
+90/10 other readings: 10% always to fun money: 118,000   blown-up 10% kept in cash: 118,000
+fun accounts that blew up: 73.6 %
+p10/p50/p90 active: [  9000.  29000. 185000.]
+p10/p50/p90 index : [ 77000. 124000. 205000.]
+SENSITIVITY (active-trader drag and stock-specific volatility; index lane unchanged)
+  columns: index median | active median | 90/10 median | % active below money put in | % active beat index | % active doubled index | 90/10 / index | 90/10 / active
+  drag 0.065 vol 0.5: 124,000  active: 48,000  90/10: 119,000 | 65.5 % | 17.8 % | 6.9 % | 0.964 | 2.5x
+  drag 0.065 vol 0.7: 124,000  active: 29,000  90/10: 118,000 | 76.5 % | 13.2 % | 6.3 % | 0.955 | 4.0x
+  drag 0.065 vol 0.9: 124,000  active: 18,000  90/10: 118,000 | 83.9 % | 9.4 % | 5.0 % | 0.950 | 6.5x
+  drag 0.100 vol 0.5: 124,000  active: 40,000  90/10: 118,000 | 72.4 % | 12.9 % | 4.6 % | 0.954 | 3.0x
+  drag 0.100 vol 0.7: 124,000  active: 25,000  90/10: 118,000 | 80.5 % | 10.4 % | 4.8 % | 0.950 | 4.6x
+  drag 0.100 vol 0.9: 124,000  active: 16,000  90/10: 117,000 | 85.9 % | 7.8 % | 4.2 % | 0.948 | 7.2x
+  drag 0.150 vol 0.5: 124,000  active: 31,000  90/10: 117,000 | 80.6 % | 7.8 % | 2.5 % | 0.944 | 3.7x
+  drag 0.150 vol 0.7: 124,000  active: 21,000  90/10: 117,000 | 85.2 % | 7.2 % | 3.2 % | 0.945 | 5.6x
+  drag 0.150 vol 0.9: 124,000  active: 14,000  90/10: 117,000 | 88.8 % | 5.9 % | 3.0 % | 0.947 | 8.2x

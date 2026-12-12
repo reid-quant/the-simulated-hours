@@ -1,0 +1,43 @@
+20,000 couples x 20 years, $130k combined pay, saver + spender
+== MAIN: today's dollars, a surprise bill every ~2 years
+average savings rate        A uncoordinated: 8.2%   B yours-mine-ours: 18.0%
+median net worth at yr 20   A: 180,000   B: 590,000
+gap of the medians: 410,000   median per-couple gap: 420,000   B richer in 100.0%
+stress years (any card debt)   A mean 8.4   B mean 1.49  (B zero in 22%)
+stress years (>$5k card debt)  A mean 2.9   B mean 0.02  (B zero in 98%)
+p10/p90 net worth  A: 69,390 / 337,313   B: 356,162 / 994,061
+== future dollars (2.5% inflation), same world
+average savings rate        A uncoordinated: 8.2%   B yours-mine-ours: 18.0%
+median net worth at yr 20   A: 280,000   B: 920,000
+gap of the medians: 640,000   median per-couple gap: 650,000   B richer in 100.0%
+stress years (any card debt)   A mean 8.8   B mean 2.28  (B zero in 9%)
+stress years (>$5k card debt)  A mean 3.3   B mean 0.02  (B zero in 98%)
+p10/p90 net worth  A: 114,148 / 534,483   B: 556,571 / 1,572,925
+== today's dollars, no surprise bills at all
+average savings rate        A uncoordinated: 8.2%   B yours-mine-ours: 18.0%
+median net worth at yr 20   A: 330,000   B: 740,000
+gap of the medians: 410,000   median per-couple gap: 400,000   B richer in 100.0%
+stress years (any card debt)   A mean 0.0   B mean 0.00  (B zero in 100%)
+stress years (>$5k card debt)  A mean 0.0   B mean 0.00  (B zero in 100%)
+p10/p90 net worth  A: 202,927 / 572,180   B: 451,356 / 1,243,237
+== future dollars, no surprise bills
+average savings rate        A uncoordinated: 8.2%   B yours-mine-ours: 18.0%
+median net worth at yr 20   A: 530,000   B: 1,170,000
+gap of the medians: 640,000   median per-couple gap: 630,000   B richer in 100.0%
+stress years (any card debt)   A mean 0.0   B mean 0.00  (B zero in 100%)
+stress years (>$5k card debt)  A mean 0.0   B mean 0.00  (B zero in 100%)
+p10/p90 net worth  A: 318,901 / 907,956   B: 707,774 / 1,970,434
+== today's dollars, bills 0.8 a year
+average savings rate        A uncoordinated: 8.2%   B yours-mine-ours: 18.0%
+median net worth at yr 20   A: 70,000   B: 500,000
+gap of the medians: 430,000   median per-couple gap: 490,000   B richer in 100.0%
+stress years (any card debt)   A mean 13.7   B mean 3.16  (B zero in 4%)
+stress years (>$5k card debt)  A mean 8.6   B mean 0.09  (B zero in 94%)
+p10/p90 net worth  A: -418,047 / 212,090   B: 296,801 / 848,294
+== today's dollars, bills 0.3 a year
+average savings rate        A uncoordinated: 8.2%   B yours-mine-ours: 18.0%
+median net worth at yr 20   A: 240,000   B: 650,000
+gap of the medians: 410,000   median per-couple gap: 400,000   B richer in 100.0%
+stress years (any card debt)   A mean 5.0   B mean 0.67  (B zero in 50%)
+stress years (>$5k card debt)  A mean 0.9   B mean 0.00  (B zero in 100%)
+p10/p90 net worth  A: 133,383 / 427,534   B: 395,434 / 1,089,999
