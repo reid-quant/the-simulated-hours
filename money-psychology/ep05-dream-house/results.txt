@@ -1,0 +1,17 @@
+year-1 housing cost / take-home (median)  dream: 53.9 %  modest: 35.5 %
+extra monthly cost of dream in year 1 (housing + commute): 1800.0   (modest household spends 900.0 /mo of it on life)
+extra commute hours over 30 yrs: 6900.0  = full-time work years: 3.3
+extra commute hours per week: 5.0
+non-principal money poured into the house over 30 yrs (median, real)  dream: 1160000.0  modest: 740000.0  gap: 420000.0
+median net worth yr 30 (full home value counted)  dream: 1950000.0  modest: 2270000.0
+   of which invested cash   dream: 1180000.0  modest: 1730000.0
+   of which home equity     dream: 720000.0  modest: 500000.0
+share of lives where dream ends with more net worth: 9.9 %
+   ...in the hottest 10% of housing markets: 22.2 %
+ever forced into card/loan debt  dream: 25.3 %  modest: 0.7 %
+median 'tight' years (<5% of take-home left)  dream: 4.0  modest: 2.0
+p10 net worth  dream: 1170000.0  modest: 1320000.0
+p50 net worth  dream: 1950000.0  modest: 2270000.0
+p90 net worth  dream: 3390000.0  modest: 4230000.0
+median paired gap in net worth (modest - dream): 310000.0
+median extra equity in the dream house: 220000.0   median invested-cash shortfall: 540000.0

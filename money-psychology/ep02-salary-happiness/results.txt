@@ -1,0 +1,48 @@
+
+UPGRADER: pay band -> mean score, mean worry penalty, person-years
+  $   0k-  30k  med $  25.8k  score  47.8  worry 12.0  n=11661
+  $  30k-  40k  med $  35.8k  score  49.1  worry 10.7  n=23673
+  $  40k-  50k  med $  45.3k  score  52.4  worry  7.5  n=34612
+  $  50k-  60k  med $  55.2k  score  54.6  worry  5.4  n=40260
+  $  60k-  75k  med $  67.4k  score  56.2  worry  4.0  n=60853
+  $  75k-  90k  med $  82.2k  score  57.6  worry  2.8  n=53946
+  $  90k- 100k  med $  94.8k  score  58.3  worry  2.1  n=30928
+  $ 100k- 120k  med $ 109.2k  score  58.9  worry  1.6  n=49771
+  $ 120k- 150k  med $ 132.9k  score  59.4  worry  1.2  n=48582
+  $ 150k- 200k  med $ 169.2k  score  59.8  worry  1.0  n=38826
+  $ 200k- 250k  med $ 220.0k  score  60.2  worry  0.8  n=15147
+  $ 250k- 300k  med $ 269.2k  score  60.5  worry  0.7  n=6455
+  $ 300k- 400k  med $ 332.4k  score  60.8  worry  0.5  n=3975
+  $ 400k-1000k  med $ 455.2k  score  61.1  worry  0.6  n=1311
+
+ANCHOR: pay band -> mean score, mean worry penalty, person-years
+  $   0k-  30k  med $  25.8k  score  47.5  worry 12.0  n=11661
+  $  30k-  40k  med $  35.8k  score  50.2  worry  9.4  n=23673
+  $  40k-  50k  med $  45.3k  score  55.3  worry  4.3  n=34612
+  $  50k-  60k  med $  55.2k  score  58.0  worry  1.8  n=40260
+  $  60k-  75k  med $  67.4k  score  59.2  worry  0.8  n=60853
+  $  75k-  90k  med $  82.2k  score  59.7  worry  0.4  n=53946
+  $  90k- 100k  med $  94.8k  score  60.0  worry  0.3  n=30928
+  $ 100k- 120k  med $ 109.2k  score  60.2  worry  0.2  n=49771
+  $ 120k- 150k  med $ 132.9k  score  60.5  worry  0.1  n=48582
+  $ 150k- 200k  med $ 169.2k  score  60.7  worry  0.1  n=38826
+  $ 200k- 250k  med $ 220.0k  score  61.0  worry  0.1  n=15147
+  $ 250k- 300k  med $ 269.2k  score  61.2  worry  0.1  n=6455
+  $ 300k- 400k  med $ 332.4k  score  61.5  worry  0.0  n=3975
+  $ 400k-1000k  med $ 455.2k  score  61.9  worry  0.0  n=1311
+
+pay where +$10k adds < 0.1 pts   UPGRADER: 169000.0   ANCHOR: 109000.0
+pay where +$10k adds < 0.25 pts  UPGRADER: 109000.0   ANCHOR: 82000.0
+
+year-30 score median  UPGRADER: 60.5  ANCHOR: 60.3
+anchor happier in year 30: 42.7 % of careers
+share of years 10-30 with real money worry (penalty > 2)  UPGRADER: 34.1 %  ANCHOR: 14.6 %
+  ...among years earning over $150k  UPGRADER: 9.4 %  ANCHOR: 0.8 %
+anchor at $60k scores 58.5; upgrader needs ~$99k to match
+anchor at $100k scores 60.1; upgrader needs ~$201k to match
+
+30-year average score  UPGRADER: 58.8  ANCHOR: 59.3
+anchor happier on average over the career: 63.7 % of careers
+share of careers where anchor is happier, years 1/5/10/20/30: [np.float64(0.0), np.float64(51.3), np.float64(42.2), np.float64(40.4), np.float64(42.7)]
+worried years (penalty > 2) per career, median  UPGRADER: 8.0  ANCHOR: 4.0
+upgrader happier in years 10-30 (pooled): 58.6 % of person-years

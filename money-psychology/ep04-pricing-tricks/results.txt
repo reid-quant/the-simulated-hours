@@ -1,0 +1,23 @@
+median extra spending per year: 2900.0
+  per month: 239.0
+median 30-yr cost if invested instead: 168000.0
+  p10 / p90: 66000.0 / 454000.0
+share of shoppers losing > $100k: 75.8 %
+share losing > $250k: 30.2 %
+raw dollars (not invested) over 30 yrs, median: 86000.0
+
+per-trick median 30-yr invested cost:
+  charm price (.99)                13,000   /yr     220
+  fake anchor ('was $200')         32,000   /yr     550
+  decoy / upgrade tier             26,000   /yr     440
+  pay later / card                 45,000   /yr     775
+  'free' threshold                  6,000   /yr      98
+  hidden fees (drip)               12,000   /yr     211
+  forgotten subscriptions          18,000   /yr     303
+biggest single trick for the median shopper: pay later / card
+pay-later + anchor + decoy share of total (median): 66.9 %
+
+three rules win back (median, invested): 93000.0
+  as share of the leak: 55.4 %
+  yearly dollars won back: 1600.0
+top-fifth reactors median cost: 258000.0  bottom-fifth: 111000.0

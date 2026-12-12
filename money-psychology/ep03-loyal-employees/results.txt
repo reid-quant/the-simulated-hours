@@ -1,0 +1,35 @@
+median lifetime pay        stayer: 3230000.0  mover: 3520000.0
+median lifetime pay gap (mover - stayer): 280000.0
+mean lifetime pay gap: 320000.0
+median wealth at 65        stayer: 1050000.0  mover: 1090000.0
+median wealth gap at 65: 30000.0
+total cost to stayer (pay gap + wealth gap, median of sum): 320000.0
+share of careers where mover earns more: 75.5 %
+share where mover ends with more wealth: 61.3 %
+median pay at 40 (yr 15)   stayer: 76000.0  mover: 85000.0
+median pay at 65           stayer: 99000.0  mover: 110000.0
+pay gap at 40 as % of stayer pay: 11.3 %
+median number of switches: 4.0
+share of single switches that paid less than staying: 33.4 %
+share of movers with at least one losing switch: 82.5 %
+median pay gap in year 4 (first switch window): 0.0
+p10 lifetime pay gap: -230000.0
+p50 lifetime pay gap: 280000.0
+p90 lifetime pay gap: 910000.0
+weak market: premium +1 pt   pay gap:    40000.0  wealth gap: -30000.0
+no premium at all            pay gap:   -70000.0  wealth gap: -50000.0
+hot market: premium +5 pts   pay gap:   540000.0  wealth gap: 90000.0
+two early moves only (first 6 yrs) pay gap: 120000.0  wealth gap: 10000.0
+never stops switching (40 yrs)  pay gap: 530000.0
+careful mover   pay gap: 300000.0  wealth gap: 70000.0
+careful mover + banks half the bump  wealth at 65: 1480000.0  gap: 350000.0  richer in 81.3 % of careers
+cumulative pay gap by age 30: 0.0
+cumulative pay gap by age 35: 10000.0
+cumulative pay gap by age 40: 36000.0
+cumulative pay gap by age 50: 127000.0
+cumulative pay gap by age 65: 284000.0
+stayer with +0.50 pts on every raise: lifetime pay vs mover: 100000.0
+stayer with +0.75 pts on every raise: lifetime pay vs mover: 300000.0
+stayer with +1.00 pts on every raise: lifetime pay vs mover: 520000.0
+lifetime pay gap in future dollars at 2.5% inflation (median): 560000.0
+break-even extra raise for the stayer: 0.38 pts a year

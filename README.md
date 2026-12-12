@@ -19,6 +19,18 @@ Folder: [`stock-market-and-money-stress-tests/`](stock-market-and-money-stress-t
 | 09 | [`stock-market-and-money-stress-tests/ep09-sp500-concentration/`](stock-market-and-money-stress-tests/ep09-sp500-concentration/) | *Your S&P 500 Index Fund Isn't Diversified Anymore* | $100,000 in a size-weighted index fund versus the same companies in equal shares, over the ten years after the three most top-heavy markets on record (1929, 1973, 2000), reshuffled 20,000 times. Odds, not a forecast and not financial advice. |
 | 10 | [`stock-market-and-money-stress-tests/ep10-four-percent-rule/`](stock-market-and-money-stress-tests/ep10-four-percent-rule/) | *The 4% Retirement Rule Breaks in 2026 (Simulated 50,000 Times)* | A retiree with $1,000,000 taking 3%, 4% or 5% a year for 30 years, replayed 50,000 times from real US years 1926–2022, then started from today's stock prices and bond yields, with health costs that outrun inflation and a crash in the first five years. Odds, not a forecast and not financial advice. |
 
+## Money Psychology
+
+Folder: [`money-psychology/`](money-psychology/)
+
+| # | Folder | Video | What it simulates |
+|---|---|---|---|
+| 01 | [`money-psychology/ep01-quietly-get-rich/`](money-psychology/ep01-quietly-get-rich/) | *Psychology of People Who Quietly Get Rich* | A high-earning visible spender against a median-income quiet builder over 30 years, same markets and luck, played out 20,000 times. Odds, not a forecast and not financial advice. |
+| 02 | [`money-psychology/ep02-salary-happiness/`](money-psychology/ep02-salary-happiness/) | *The Exact Salary Where Money Stops Making You Happier* | 20,000 careers lived twice, once spending every raise and once banking half of it, with a daily happiness score built from four studies, to find where more pay stops helping. Odds, not a forecast and not financial advice. |
+| 03 | [`money-psychology/ep03-loyal-employees/`](money-psychology/ep03-loyal-employees/) | *Why Loyal Employees Quietly Lose $350,000* | A worker who never leaves their first employer against one who switches every few years until 40, pay and savings from 25 to 65, played out 20,000 times. Odds, not a forecast and not financial advice. |
+| 04 | [`money-psychology/ep04-pricing-tricks/`](money-psychology/ep04-pricing-tricks/) | *7 Psychological Pricing Tricks Quietly Draining You* | What seven everyday pricing tricks cost 20,000 shoppers over 30 years once the extra spending is counted as money not invested, and what three checkout rules win back. Odds, not a forecast and not financial advice. |
+| 05 | [`money-psychology/ep05-dream-house/`](money-psychology/ep05-dream-house/) | *Why Buying Your "Dream House" Makes You Less Happy* | One household buying a bigger house 45 minutes out or a smaller one 15 minutes away, money, commute time and debt over 30 years, lived 20,000 times. Odds, not a forecast and not financial advice. |
+
 ## Run it
 
 You need Python 3. Each episode folder runs the same way:
@@ -28,7 +40,9 @@ cd stock-market-and-money-stress-tests/ep01-dotcom-crash
 pip install -r requirements.txt && python sim.py
 ```
 
-Add `v` (`python sim.py v`) to print every stress test from the video.
+Add `v` (`python sim.py v`) to print every stress test from the video (Stock Market & Money Stress Tests episodes).
+
+Money Psychology episodes also include `slides.py`, which redraws the video's data slides from the same run: `python slides.py sim.py slides`.
 
 Random seeds are fixed, so you get the same numbers as the video.
 

@@ -1,0 +1,15 @@
+median lifetime pay   A: 4230000.0  B: 2460000.0
+median wealth yr 30   A: 670000.0  B: 1230000.0
+share of careers where B ends richer: 100.0 %
+median year B pulls ahead: 7.0
+A ahead at year 5 in % of careers: 66.8
+median wealth yr 5   A: 76000.0  B: 72000.0
+median wealth yr 10  A: 150000.0  B: 168000.0
+A ever in debt: 21.3 %   B ever in debt: 13.2 %
+cost of 1% fee to B over 30 yrs (median): 150000.0
+p10  A: 280000.0  B: 620000.0
+p50  A: 670000.0  B: 1230000.0
+p90  A: 1470000.0  B: 2460000.0
+same luck, B richer: 100.0 %   different luck, B richer: 76.9 %
+spender's extra lifetime pay (median): 1760000.0
+savings rate in year 30 (median)  A: 11.7 %  B: 38.5 %
