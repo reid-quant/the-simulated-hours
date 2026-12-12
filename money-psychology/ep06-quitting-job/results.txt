@@ -1,0 +1,30 @@
+=== cold turkey ===
+survived 5 years (never broke): 38.8 %
+went broke within 5 years: 61.2 %
+median month of going broke (of those who did): 13.0
+median cash at month 60, all runs (broke ones back at work after): 56000.0
+median cash at month 60, survivors only: 177000.0
+=== side-builder ===
+made it full-time (ever quit for the business): 51.5 %
+full-time and still running at month 60: 51.5 %
+went broke after quitting: 0.0 %
+hit the month-18 kill switch: 37.9 %
+still side-building at month 60 (never quit, never killed): 10.6 %
+never broke at any point: 100.0 %
+median month of quitting (those who quit): 17.0
+median cash at month 60, all runs: 125000.0
+median cash at month 60, full-time runs: 164000.0
+kill-switch: median cash at month 18: 55000.0  gain vs 35k start: 20000.0  min: 50000.0
+=== comparison ===
+odds ratio, side full-time / cold-turkey survived: 1.33
+same idea, cold turkey broke but side-builder made it full-time: 12.7 %
+=== sensitivity (side-builder full-time % / cold-turkey survival %) ===
+side speed 0.4: full-time 45.3 %  kill 48.0 %  broke 0.0 %
+side speed 0.5: full-time 49.0 %  kill 42.3 %  broke 0.0 %
+side speed 0.6: full-time 51.5 %  kill 37.9 %  broke 0.0 %
+side speed 0.8: full-time 54.8 %  kill 32.0 %  broke 0.0 %
+kill bar 500/month: full-time 51.9 %  kill 18.7 %  median cash 144000.0
+kill bar 1500/month: full-time 46.5 %  kill 51.7 %  median cash 113000.0
+kill bar 3000/month: full-time 27.7 %  kill 72.3 %  median cash 115000.0
+kill at month 12: full-time 47.9 %  kill 48.8 %
+kill at month 24: full-time 51.9 %  kill 32.0 %

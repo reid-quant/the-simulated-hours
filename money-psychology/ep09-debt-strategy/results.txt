@@ -1,0 +1,13 @@
+=== Exact arithmetic: $24,000 across 4 debts, $850/month ===
+Minimums: 2% of balance, $25 floor; interest monthly (APR/12)
+Avalanche: debt-free month 39, interest $8,664, first account closed month 18, close months [39, 24, 18, 38]
+Snowball : debt-free month 39, interest $9,089, first account closed month 4, close months [4, 12, 26, 39]
+Extra interest for snowball: $425 ($10.89 a month)
+Snowball if freed minimums are spent, not rolled: 49 months (4.1 years), interest $10,452
+Wide-gap example ($5k@4%, $10k@35%) at $500/mo: avalanche $7,965 in 46 mo, snowball $14,304 in 59 mo, cost of snowball $6,340
+Wide-gap example ($5k@4%, $10k@35%) at $850/mo: avalanche $3,093 in 22 mo, snowball $5,296 in 24 mo, cost of snowball $2,203
+
+=== Behaviour: 20,000 borrowers per plan, seed 9 (parameters are guesses) ===
+Avalanche finished: 47.7%
+Snowball finished:  59.9%
+Snowball relative lift: +26%
